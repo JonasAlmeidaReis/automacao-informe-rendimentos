@@ -1,0 +1,235 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <title>Informe de Rendimentos - PF</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <div class="block header-block">
+        <img class="header-logo" src="./logo-generico.svg" alt="Logotipo genérico" />
+        <div class="header-texts">
+            <div class="doc-title">Imposto sobre a Renda da Pessoa Física</div>
+            <div class="subtitle">Comprovante de Rendimentos Pagos e de Imposto sobre a Renda Retido na Fonte.</div>
+            <div class="doc-subtitle">Exercício de {{EXERCICIO}} - Ano-calendário de {{ANO_CALENDARIO}}</div>
+        </div>
+    </div>
+
+    <div class="block">
+        <h3>1. Fonte Pagadora Pessoa Jurídica</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>CNPJ</th>
+                    <th>Nome Empresarial</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>{{FONTE_PAGADORA_CNPJ}}</td>
+                    <td>{{FONTE_PAGADORA_NOME}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <h3>2. Pessoa Física Beneficiária dos Rendimentos</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>CPF</th>
+                    <th>Nome Completo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>000.000.000-00</td>
+                    <td>NOME DO BENEFICIÁRIO</td>
+                </tr>
+            </tbody>
+        </table>
+        <br />
+        <div>Natureza do Rendimento: Rendimentos do trabalho sem vínculo empregatício</div>
+    </div>
+
+    <div class="block">
+        <h3>3. Rendimentos Tributáveis, Deduções e Imposto sobre a Renda Retido da Fonte</h3>
+        <div class="small right">Valores em reais</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Descrição</th>
+                    <th class="valor right">Valor</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1. Total dos rendimentos (inclusive férias)</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>2. Contribuição previdenciária oficial</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>3. Contribuição a entidades de previdência complementar, pública ou privada, e a fundos de aposentadoria programada individual (Fapi) (preencher também o quadro 7)</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>4. Pensão alimentícia (preencher também o quadro 7)</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>5. Imposto sobre a renda retido na fonte</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <h3>4. Rendimentos Isentos e Não Tributáveis</h3>
+        <div class="small right">Valores em reais</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Descrição</th>
+                    <th class="valor right">Valor</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1. Parcela isenta dos proventos de aposentadoria, reserva remunerada, reforma e pensão (65 anos ou mais), exceto a parcela isenta do 13º salário</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>2. Parcela isenta do 13º salário de aposentadoria, reserva remunerada, reforma e pensão (65 anos ou mais)</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>3. Diárias e ajuda de custo</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>4. Pensão e proventos de aposentadoria ou reforma por moléstia grave; proventos de aposentadoria ou reforma por acidente em serviço</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>5. Lucros e dividendos, apurados a partir de 1996, pagos por pessoa jurídica (lucro real, presumido ou arbitrado)</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>6. Valores pagos ao titular ou sócio da microempresa ou empresa de pequeno porte, exceto pro labore, aluguéis ou serviços prestados</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>7. Indenizações por rescisão de contrato de trabalho, inclusive a título de PDV e por acidente de trabalho</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>8. Juros de mora recebidos, devidos pelo atraso no pagamento de remuneração por exercício de emprego, cargo ou função</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>9. Outros:</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <h3>5. Rendimentos Sujeitos à Tributação Exclusiva (rendimento líquido)</h3>
+        <div class="small right">Valores em reais</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Descrição</th>
+                    <th class="valor right">Valor</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1. Décimo terceiro salário</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>2. Imposto sobre a renda retido na fonte sobre 13º salário</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>3. Outros</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <h3>6. Rendimentos Recebidos Acumuladamente - Art. 12-A da Lei nº 7.713, de 1988 (sujeitos à tributação exclusiva)</h3>
+        <div class="small">6.1 Número do processo: __________________________ Quantidade de meses 0 Natureza do rendimento: __________________________</div>
+        <div class="small right">Valores em reais</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Descrição</th>
+                    <th class="valor right">Valor</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1. Total dos rendimentos tributáveis (inclusive férias e décimo terceiro salário)</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>2. Exclusão: Despesas com a ação judicial</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>3. Dedução: Contribuição previdenciária oficial</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>4. Dedução: Pensão alimentícia (preencher também o quadro 7)</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>5. Imposto sobre a renda retido na fonte (IRRF)</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+                <tr>
+                    <td>6. Rendimentos isentos de pensão, proventos de aposentadoria ou reforma por moléstia grave ou aposentadoria ou reforma por acidente em serviço</td>
+                    <td class="right valor">0,00</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <h3>7. Informações Complementares</h3>
+    </div>
+
+    <div class="block">
+        <h3>8. Responsável pelas Informações</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Data</th>
+                    <th>Assinatura</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>{{RESPONSAVEL_NOME}}</td>
+                    <td>{{RESPONSAVEL_DATA}}</td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">Aprovado pela Instrução Normativa RFB nº 2.060, de 13 de dezembro de 2021.</div>
+</body>
+</html>

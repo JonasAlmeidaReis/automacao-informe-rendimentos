@@ -1,0 +1,119 @@
+﻿:root {
+    --logo-size: 64px;
+    --logo-size-mobile: 56px;
+    --border-color: #cfcfcf;
+    --text-color: #222;
+    --text-muted: #555;
+    --header-bg: #f4f4f4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    color: var(--text-color);
+    font-size: 12px;
+}
+
+.doc-title {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.doc-subtitle {
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.subtitle {
+    margin-top: 8px;
+    color: #333;
+}
+
+.block {
+    margin: 7px 0;
+    padding: 6px;
+}
+
+.block h3 {
+    margin: 0 0 4px;
+    font-size: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid var(--border-color);
+    padding: 2px 3px;
+    vertical-align: top;
+}
+
+th {
+    background: var(--header-bg);
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
+
+.small {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.footer {
+    margin-top: 8px;
+    font-size: 11px;
+}
+
+.valor {
+    width: 100px;
+    white-space: nowrap;
+}
+
+.header-block {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.header-texts {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-logo {
+    width: var(--logo-size);
+    height: var(--logo-size);
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .header-logo {
+        width: var(--logo-size-mobile);
+        height: var(--logo-size-mobile);
+    }
+}
+
+@media print {
+    body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .header-block {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        page-break-before: avoid;
+        page-break-after: avoid;
+    }
+}

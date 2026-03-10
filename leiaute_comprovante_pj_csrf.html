@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <title>Informe de Rendimentos - PJ CSRF</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <div class="block header-block">
+        <img class="header-logo" src="./logo-generico.svg" alt="Logotipo genérico" />
+        <div class="header-texts">
+            <div class="doc-title">CSLL, COFINS e PIS/PASEP</div>
+            <div class="subtitle">Comprovante Anual de Retenção de CSLL, COFINS e PIS/PASEP (Lei nº 10.833/2003, Art. 30)</div>
+            <div class="doc-subtitle">Exercício de {{EXERCICIO}} - Ano-calendário de {{ANO_CALENDARIO}}</div>
+        </div>
+    </div>
+
+    <div class="block">
+        <h3>1. Fonte Pagadora</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>CNPJ</th>
+                    <th>Nome Empresarial</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>{{FONTE_PAGADORA_CNPJ}}</td>
+                    <td>{{FONTE_PAGADORA_NOME}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <h3>2. Pessoa Jurídica Fornecedora do Serviço</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>CNPJ</th>
+                    <th>Nome Empresarial</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>00.000.000/0000-00</td>
+                    <td>RAZÃO SOCIAL EXEMPLO LTDA</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <h3>3. Relação de Pagamentos e Retenções</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Mês do Pagamento</th>
+                    <th>Código da Retenção</th>
+                    <th class="right">Valor Pago (R$)</th>
+                    <th class="right">Valor Retido (R$)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>-</td>
+                    <td>0000</td>
+                    <td class="right">0,00</td>
+                    <td class="right">0,00</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <h3>4. Informações Complementares</h3>
+    </div>
+
+    <div class="block">
+        <h3>5. Responsável pelas Informações</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Data</th>
+                    <th>Assinatura</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>{{RESPONSAVEL_NOME}}</td>
+                    <td>{{RESPONSAVEL_DATA}}</td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">Aprovado pela IN/SRF nº 459/2004.</div>
+</body>
+</html>

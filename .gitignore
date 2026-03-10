@@ -1,0 +1,12 @@
+﻿# Ambientes Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Saídas geradas
+informes/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
