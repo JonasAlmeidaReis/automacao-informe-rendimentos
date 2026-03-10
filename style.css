@@ -1,119 +1,141 @@
 ﻿:root {
-    --logo-size: 64px;
-    --logo-size-mobile: 56px;
-    --border-color: #cfcfcf;
-    --text-color: #222;
-    --text-muted: #555;
-    --header-bg: #f4f4f4;
-}
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: "Segoe UI", Tahoma, sans-serif;
-    color: var(--text-color);
-    font-size: 12px;
-}
-
-.doc-title {
-    font-weight: 700;
-    font-size: 16px;
-}
-
-.doc-subtitle {
-    font-weight: 700;
-    font-size: 12px;
-}
-
-.subtitle {
-    margin-top: 8px;
-    color: #333;
-}
-
-.block {
-    margin: 7px 0;
-    padding: 6px;
-}
-
-.block h3 {
-    margin: 0 0 4px;
-    font-size: 12px;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-th,
-td {
-    border: 1px solid var(--border-color);
-    padding: 2px 3px;
-    vertical-align: top;
-}
-
-th {
-    background: var(--header-bg);
-    text-align: left;
-}
-
-.right {
-    text-align: right;
-}
-
-.small {
-    font-size: 11px;
-    color: var(--text-muted);
-}
-
-.footer {
-    margin-top: 8px;
-    font-size: 11px;
-}
-
-.valor {
-    width: 100px;
-    white-space: nowrap;
-}
-
-.header-block {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 24px;
-}
-
-.header-texts {
-    display: flex;
-    flex-direction: column;
-}
-
-.header-logo {
-    width: var(--logo-size);
-    height: var(--logo-size);
-    object-fit: contain;
-}
-
-@media (max-width: 600px) {
-    .header-logo {
-        width: var(--logo-size-mobile);
-        height: var(--logo-size-mobile);
-    }
+	--logo-size: 30px;
+	--logo-size-mobile: 30px;
 }
 
 @media print {
-    body {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-    }
+	body {
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}         
+	.header-block {
+		break-inside: avoid;
+		page-break-inside: avoid;
+		page-break-before: avoid;
+		page-break-after: avoid;
+	}
+	.header-block {
+		display: table !important;
+		width: 100%;
+	}
+	.header-logo-cell {
+		display: table-cell !important;
+		width: 30px !important;
+		vertical-align: middle !important;
+		padding-right: 12px !important;
+	}
+	.header-logo {
+		display: block !important;
+		width: 30px !important;
+		height: 30px !important;
+		max-width: 30px !important;
+		max-height: 30px !important;
+		vertical-align: middle !important;
+	}
+	.header-texts {
+		display: table-cell !important;
+		vertical-align: middle !important;
+	}
+	/* Evita quebra do bloco 8 e repetição de cabeçalho no PDF. */
+	.block-responsavel,
+	.block-responsavel table {
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+	.table-responsavel thead {
+		display: table-row-group;
+	}
+}
 
-    .header-block {
-        break-inside: avoid;
-        page-break-inside: avoid;
-        page-break-before: avoid;
-        page-break-after: avoid;
-    }
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	color: #222;
+	font-size: 12px;
+}
+
+.doc-title {
+	font-weight: 700;
+	font-size: 16px;
+}
+
+.doc-subtitle {
+	font-weight: 700;
+	font-size: 12px;
+}
+
+.subtitle {
+	margin-top: 10px;
+	font-size: 12px;
+	color: #333;
+}
+
+.block {
+	padding: 6px;
+	margin: 7px 0;
+}
+
+.block h3 {
+	margin: 0 0 4px;
+	font-size: 12px;
+}
+
+table {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+th, td {
+	border: 1px solid #cfcfcf;
+	padding: 2px 3px;
+}
+
+th {
+	background: #f4f4f4;
+	text-align: left;
+}
+
+.right {
+	text-align: right;
+}
+
+.small {
+	font-size: 11px;
+	color: #555;
+}
+
+.footer {
+	margin-top: 8px;
+	font-size: 11px;
+}
+
+.valor {
+	width: 100px;
+	white-space: nowrap;
+}
+
+.header-block {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 30px;
+}
+
+.header-logo-cell {
+	display: flex;
+	align-items: center;
+	flex: 0 0 auto;
+}
+
+.header-texts {
+	display: flex;
+	flex-direction: column;
+}
+
+.header-logo {
+	width: 30px;
+	height: 30px;
+	width: var(--logo-size);
+	height: var(--logo-size);
+	object-fit: contain;
+	image-rendering: auto;
 }
